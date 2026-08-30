@@ -1,9 +1,0 @@
-build/
-.dart_tool/
-.packages
-.pub/
-.flutter-plugins
-.flutter-plugins-dependencies
-local.properties
-google-services.json
-GoogleService-Info.plist
